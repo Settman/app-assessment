@@ -23,7 +23,7 @@ export default function AccountScreen() {
           <View style={styles.avatar}>
             <Ionicons name="person" size={32} color={XendColors.textMuted} />
           </View>
-          <Text style={styles.username}>@winer_kachi</Text>
+          <Text style={styles.username}>@joshua</Text>
           <View style={styles.copyButton}>
             <Ionicons name="copy-outline" size={18} color={XendColors.textMuted} />
           </View>

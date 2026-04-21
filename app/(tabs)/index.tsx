@@ -21,7 +21,7 @@ export default function HomeScreen() {
             <Ionicons name="person" size={24} color={XendColors.textMuted} />
           </View>
           <View>
-            <Text style={styles.greeting}>Hi, @winner_kachi</Text>
+            <Text style={styles.greeting}>Hi, @joshua</Text>
             <Text style={styles.subGreeting}>Start saving now</Text>
           </View>
         </View>
@@ -30,7 +30,7 @@ export default function HomeScreen() {
 
       <ScrollView showsVerticalScrollIndicator={false}>
         {/* Portfolio Card with Savings Sub-card */}
-        <PortfolioCard balance="20,450,120.00" currency="₦" />
+        <PortfolioCard balance="2,450,120.00" currency="₦" />
         
         <View style={styles.savingsCard}>
           <View style={styles.savingsLeft}>

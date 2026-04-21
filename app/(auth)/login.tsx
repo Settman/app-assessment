@@ -23,7 +23,7 @@ export default function LoginScreen() {
           <View style={styles.avatar}>
             <Ionicons name="person" size={40} color={XendColors.textMuted} />
           </View>
-          <Text style={styles.welcomeText}>Welcome, winner_kachi</Text>
+          <Text style={styles.welcomeText}>Welcome, joshua</Text>
         </View>
 
         <Text style={styles.title}>Enter your password</Text>
